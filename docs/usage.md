@@ -1,10 +1,10 @@
 # Usage guide
 
-How to place Reflex Design artwork so it keeps looking like one set.
+How to place hwn-design artwork so it keeps looking like one set.
 
 ## The grid
 
-All artwork uses one 2:1 isometric projection (the same as reflex-hs.jp):
+All artwork uses one 2:1 isometric projection:
 
 | Axis | Screen direction |
 |---|---|
@@ -91,4 +91,3 @@ is not installed, so they render everywhere.
 - Don't rotate parts (the projection only works at the drawn angle) or flip them so text mirrors.
 - Don't recolor single faces; if you need a different color scheme, change `tokens/palette.json` and regenerate the whole set.
 - Don't add third-party logos to the devices.
-- Don't use the Reflex name or logo as if it were part of the set ([TRADEMARKS.md](../TRADEMARKS.md)).

@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 180" width="200" height="180" role="img" aria-label="Padlock and key">
   <title>Padlock and key</title>
-  <!-- Reflex Design (https://github.com/reflex-hs/reflex-design) by Reflex Hardware Security, CC BY 4.0 -->
+  <!-- hwn-design (https://github.com/hina-kura49/hwn-design) by hina-kura49, CC BY 4.0 -->
   <defs><linearGradient id="rx-deep" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#a796ff"/><stop offset="1" stop-color="#7a66f2"/></linearGradient><linearGradient id="rx-purple" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#9b86ff"/><stop offset="1" stop-color="#6d58f0"/></linearGradient></defs>
   <ellipse cx="100" cy="162" rx="74" ry="13" fill="#6d58f0" opacity=".09"/>
   <path transform="matrix(1 .5 -1 .5 134 120)" d="M0 10 A10 10 0 1 0 20 10 A10 10 0 1 0 0 10Z M6 10 A4 4 0 1 0 14 10 A4 4 0 1 0 6 10Z M19 7 H52 V13 H48 V19 H43 V13 H38 V18 H33 V13 H19Z" fill-rule="evenodd" fill="#8574e6"/>

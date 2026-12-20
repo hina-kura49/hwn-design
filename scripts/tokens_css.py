@@ -13,12 +13,12 @@ def kebab(s: str) -> str:
 
 
 def main() -> None:
-    lines = ["/* Reflex Design tokens. Generated from tokens/palette.json by scripts/tokens_css.py. */",
-             "/* Artwork and tokens: CC BY 4.0, Reflex Hardware Security. */", ":root {"]
+    lines = ["/* hwn-design tokens. Generated from tokens/palette.json by scripts/tokens_css.py. */",
+             "/* Artwork and tokens: CC BY 4.0, hina-kura49. */", ":root {"]
     lines.append("  /* brand colors */")
     for k, v in PAL["colors"].items():
         lines.append(f"  --rx-{kebab(k)}: {v};")
-    lines.append("  /* UI colors (as used on reflex-hs.jp) */")
+    lines.append("  /* UI colors */")
     for k, v in PAL["ui"].items():
         lines.append(f"  --rx-ui-{kebab(k)}: {v};")
     lines.append("  /* isometric tones: top / left-front / right-front faces */")

@@ -1,5 +1,5 @@
-/* Reflex Design tokens. Generated from tokens/palette.json by scripts/tokens_css.py. */
-/* Artwork and tokens: CC BY 4.0, Reflex Hardware Security. */
+/* hwn-design tokens. Generated from tokens/palette.json by scripts/tokens_css.py. */
+/* Artwork and tokens: CC BY 4.0, hina-kura49. */
 :root {
   /* brand colors */
   --rx-primary: #6d58f0;
@@ -9,7 +9,7 @@
   --rx-white: #ffffff;
   --rx-metal: #c9c1ee;
   --rx-night: #1a1538;
-  /* UI colors (as used on reflex-hs.jp) */
+  /* UI colors */
   --rx-ui-ink: #17172b;
   --rx-ui-text: #2c2c3f;
   --rx-ui-muted: #6b6b80;

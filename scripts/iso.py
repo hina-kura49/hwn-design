@@ -1,11 +1,11 @@
-"""Shared isometric canvas and drawing primitives for Reflex Design.
+"""Shared isometric canvas and drawing primitives for hwn-design.
 
 Every illustration is drawn on the same 2:1 isometric grid
 (x runs right-down, y runs left-down, z runs up) with the palette in
 tokens/palette.json. Only three faces of a box are ever visible: the top,
 the left-front face (normal +y) and the right-front face (normal +x).
 
-Artwork: CC BY 4.0, Reflex Hardware Security. Code: MIT. See LICENSE / LICENSE-CODE.
+Artwork: CC BY 4.0, hina-kura49. Code: MIT. See LICENSE / LICENSE-CODE.
 """
 
 from __future__ import annotations
@@ -21,7 +21,7 @@ T = PAL["tones"]
 G = PAL["gradients"]
 WIRES = PAL["wires"]
 MONO = "JetBrains Mono,ui-monospace,Menlo,Consolas,monospace"
-CREDIT = "Reflex Design (https://github.com/reflex-hs/reflex-design) by Reflex Hardware Security, CC BY 4.0"
+CREDIT = "hwn-design (https://github.com/hina-kura49/hwn-design) by hina-kura49, CC BY 4.0"
 
 
 def f(n: float) -> str:
