@@ -1,5 +1,5 @@
 {
-  "name": "Reflex Design",
+  "name": "hwn-design",
   "version": "1.0.0",
   "grid": "2:1 isometric. x runs right-down (1, 0.5), y runs left-down (-1, 0.5), z runs up (0, -1).",
   "colors": {

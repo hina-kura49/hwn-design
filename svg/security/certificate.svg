@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 180" width="200" height="180" role="img" aria-label="Certificate / compliance document">
   <title>Certificate / compliance document</title>
-  <!-- Reflex Design (https://github.com/reflex-hs/reflex-design) by Reflex Hardware Security, CC BY 4.0 -->
+  <!-- hwn-design (https://github.com/hina-kura49/hwn-design) by hina-kura49, CC BY 4.0 -->
   <defs><linearGradient id="rx-purple" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#9b86ff"/><stop offset="1" stop-color="#6d58f0"/></linearGradient><linearGradient id="rx-top" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#efecff"/></linearGradient></defs>
   <ellipse cx="100" cy="162" rx="74" ry="13" fill="#6d58f0" opacity=".09"/>
   <path transform="matrix(1 .5 0 1 65 17.5)" d="M6 0 H64 A6 6 0 0 1 70 6 V78 A6 6 0 0 1 64 84 H6 A6 6 0 0 1 0 78 V6 A6 6 0 0 1 6 0Z" fill="#b3a6f2" stroke="#b3a6f2" stroke-width="1.4" stroke-linejoin="round"/>

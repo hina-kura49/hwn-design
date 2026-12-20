@@ -27,8 +27,8 @@ def sheet(cat: str, items: list[dict], dark: bool) -> Path:
         f'<figure><img src="{ROOT / i["svg"]}"><figcaption>{i["name"]}</figcaption></figure>' for i in items)
     label = items[0]["categoryLabel"]
     html = f'''<!doctype html><html><body style="margin:0;background:{bg};font:13px ui-monospace,Menlo,monospace;color:{fg}">
-<div style="padding:24px 24px 4px"><b style="font-size:16px">Reflex Design &middot; {label}</b>
-<span style="opacity:.7;margin-left:10px">{len(items)} pieces &middot; CC BY 4.0 &middot; Reflex Hardware Security</span></div>
+<div style="padding:24px 24px 4px"><b style="font-size:16px">hwn-design &middot; {label}</b>
+<span style="opacity:.7;margin-left:10px">{len(items)} pieces &middot; CC BY 4.0 &middot; hina-kura49</span></div>
 <div style="display:grid;grid-template-columns:repeat({cols},{'760px' if scenes else '232px'});gap:12px;padding:12px 24px 24px">{cells}</div>
 <style>figure{{margin:0;background:{card};border-radius:14px;padding:8px 16px 8px;text-align:center}}
 img{{display:block;margin:0 auto}}figcaption{{margin-top:2px}}</style></body></html>'''

@@ -1,8 +1,8 @@
-# Reflex Design
+# hwn-design
 
 Open isometric illustrations of hardware, devices and security concepts — **43 parts and 4 hero scenes**, drawn on one shared grid and palette, plus the tokens and scripts that make them.
 
-Made by [Reflex Hardware Security](https://reflex-hs.jp). Artwork licensed under **[CC BY 4.0](LICENSE)** — use it anywhere, including commercially, as long as you give credit. Scripts under [MIT](LICENSE-CODE).
+Made by [hina-kura49](https://github.com/hina-kura49). Artwork licensed under **[CC BY 4.0](LICENSE)** — use it anywhere, including commercially, as long as you give credit. Scripts under [MIT](LICENSE-CODE).
 
 ![A circuit board wired through a UART adapter to a laptop](svg/scenes/hero-uart-debug.svg)
 
@@ -126,23 +126,25 @@ On dark backgrounds the artwork keeps its colors (see [docs/contact-security-dar
 CC BY 4.0 asks you to give credit, link the license, and say if you changed anything. Put a line like this near the artwork, in the footer, or in your credits page:
 
 ```text
-Illustrations: Reflex Design by Reflex Hardware Security (https://github.com/reflex-hs/reflex-design), CC BY 4.0
+Illustrations: hwn-design (https://github.com/hina-kura49/hwn-design) by hina-kura49, CC BY 4.0
 ```
 
 If you modified them:
 
 ```text
-Illustrations adapted from Reflex Design by Reflex Hardware Security (https://github.com/reflex-hs/reflex-design), CC BY 4.0. Changes: recolored, cropped.
+Illustrations adapted from hwn-design (https://github.com/hina-kura49/hwn-design) by hina-kura49, CC BY 4.0. Changes: recolored, cropped.
 ```
 
 HTML:
 
 ```html
-Illustrations: <a href="https://github.com/reflex-hs/reflex-design">Reflex Design</a> by Reflex Hardware Security,
+Illustrations: <a href="https://github.com/hina-kura49/hwn-design">hwn-design</a> by hina-kura49,
 <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>
 ```
 
-The company name and logo are trademarks and are not licensed for other uses — see [TRADEMARKS.md](TRADEMARKS.md). Please don't present your work as made or endorsed by Reflex.
+This set was previously published as "Reflex Design by Reflex Hardware Security". If you already credit it that way, your credit stays valid — you don't need to change it.
+
+Please don't present your work as made or endorsed by the author, and give a remix a name of its own. Questions: open an [issue](https://github.com/hina-kura49/hwn-design/issues).
 
 ## Design tokens
 
@@ -176,18 +178,19 @@ Add a part: write a function in the right `parts_*.py`, add it to that module's 
 
 ## License
 
-- Artwork (`svg/`, `png/`, `docs/*.png`), tokens and docs: [CC BY 4.0](LICENSE) — © 2026 Reflex Hardware Security.
+- Artwork (`svg/`, `png/`, `docs/*.png`), tokens and docs: [CC BY 4.0](LICENSE) — © 2026 hina-kura49.
 - Scripts (`scripts/`): [MIT](LICENSE-CODE).
-- The Reflex name and logo are not licensed: [TRADEMARKS.md](TRADEMARKS.md).
 - No third-party logos or artwork are included; every shape is drawn from scratch by the scripts.
 
 ## 日本語
 
-Reflex Hardware Security が描いた、ハードウェア・機器・セキュリティの立体（アイソメトリック）のイラスト集です。部品の絵と場面の絵、色の決まり（トークン）、絵を書き出すスクリプトをまとめています。
+hina-kura49 が描いた、ハードウェア・機器・セキュリティの立体（アイソメトリック）のイラスト集です。部品の絵と場面の絵、色の決まり（トークン）、絵を書き出すスクリプトをまとめています。
 
 - **使ってよい範囲**: 商用も含めて、自由に使う・作り変える・配ることができます（CC BY 4.0）。
 - **条件**: 絵の近くやクレジットの欄に、出典を書いてください。例:
-  `イラスト: Reflex Design（Reflex Hardware Security, https://github.com/reflex-hs/reflex-design）CC BY 4.0`
+  `イラスト: hwn-design（hina-kura49, https://github.com/hina-kura49/hwn-design）CC BY 4.0`
   作り変えた場合は「改変あり」と書き添えてください。
-- **会社名とロゴ**は商標で、このライセンスの対象外です（[TRADEMARKS.md](TRADEMARKS.md)）。Reflex が作った・推薦しているように見える使い方はしないでください。
+- **以前の表記**: このイラスト集は以前「Reflex Design by Reflex Hardware Security」という名前で公開していました。その表記で使っている場合は、そのままで有効です（直さなくてかまいません）。
+- 作者が作った・推薦しているように見える使い方はしないでください。
+- 質問や連絡は、このリポジトリの Issue へお願いします。
 - スクリプトは MIT ライセンスです。色や大きさの決まりは [docs/usage.md](docs/usage.md) にあります。

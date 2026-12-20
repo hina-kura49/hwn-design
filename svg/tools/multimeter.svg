@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 180" width="200" height="180" role="img" aria-label="Multimeter with test leads">
   <title>Multimeter with test leads</title>
-  <!-- Reflex Design (https://github.com/reflex-hs/reflex-design) by Reflex Hardware Security, CC BY 4.0 -->
+  <!-- hwn-design (https://github.com/hina-kura49/hwn-design) by hina-kura49, CC BY 4.0 -->
   <defs><linearGradient id="rx-purple" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#9b86ff"/><stop offset="1" stop-color="#6d58f0"/></linearGradient><linearGradient id="rx-screen" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f6f3ff"/><stop offset="1" stop-color="#d8d0fb"/></linearGradient></defs>
   <ellipse cx="100" cy="162" rx="74" ry="13" fill="#6d58f0" opacity=".09"/>
   <path transform="matrix(1 .5 0 1 43 35.5)" d="M10 0 H44 A10 10 0 0 1 54 10 V76 A10 10 0 0 1 44 86 H10 A10 10 0 0 1 0 76 V10 A10 10 0 0 1 10 0Z" fill="#5d4ad8" stroke="#5d4ad8" stroke-width="1.4" stroke-linejoin="round"/>
